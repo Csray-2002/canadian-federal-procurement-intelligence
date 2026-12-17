@@ -20,10 +20,7 @@ An end-to-end data analytics project examining Canadian federal procurement cont
 | Tools | Python (pandas), Microsoft SQL Server, Power BI Desktop |
 | Dashboard | 4 analytical pages + 1 supplier drill-through page |
 
-**Author:** [Your Name]  
-**LinkedIn:** [Your LinkedIn URL]  
-**GitHub:** [Your GitHub URL]
-
+**Author:** Chirag Ray
 ---
 
 ## 1. Business Objectives
