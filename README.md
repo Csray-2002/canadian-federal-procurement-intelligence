@@ -414,5 +414,5 @@ The project demonstrates an end-to-end data analytics workflow, from raw data va
 
 Graduate student in the Master of Applied Computing program at the University of Windsor, building practical experience in data analytics, SQL, Python, and Power BI.
 
-Interested in applying analytical and technical skills to real-world business problems, transforming complex datasets into meaningful insights, and supporting data-driven decision-making.
+Interested in applying analytical and technical skills to real-world business problems, transforming complex datasets into meaningful insights, and supporting data-driven decision-making
 
